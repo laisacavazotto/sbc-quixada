@@ -144,7 +144,7 @@ FUNCTION {fin.entry}
   doi empty$
     'skip$
     { newline$
-      "\newblock DOI: \url{https://doi.org/" doi * "}" * write$ }
+      "\newblock DOI: \href{https://doi.org/" doi * "}{\nolinkurl{" * doi * "}}" * write$ }
   if$
   newline$
 }

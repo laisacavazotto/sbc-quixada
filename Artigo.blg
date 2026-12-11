@@ -5,15 +5,15 @@ The style file: sbc.bst
 Database file #1: Referencias/referencias.bib
 Warning--empty booktitle in Sailaja2021Designing
 You've used 60 entries,
-            1950 wiz_defined-function locations,
-            920 strings with 19996 characters,
-and the built_in function-call counts, 25358 in all, are:
+            1954 wiz_defined-function locations,
+            922 strings with 20012 characters,
+and the built_in function-call counts, 25468 in all, are:
 = -- 2412
 > -- 1155
 < -- 35
 + -- 400
 - -- 389
-* -- 2177
+* -- 2287
 := -- 4356
 add.period$ -- 196
 call.type$ -- 60
