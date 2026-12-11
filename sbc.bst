@@ -43,6 +43,7 @@ ENTRY
     author
     booktitle
     chapter
+    doi
     edition
     editor
     howpublished
@@ -140,6 +141,11 @@ FUNCTION {output.bibitem}
 FUNCTION {fin.entry}
 { add.period$
   write$
+  doi empty$
+    'skip$
+    { newline$
+      "\newblock DOI: \url{https://doi.org/" doi * "}" * write$ }
+  if$
   newline$
 }
 

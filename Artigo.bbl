@@ -5,12 +5,14 @@ Angelopoulos, S., Merali, Y., e Panagiotopoulos, P. (2021).
 \newblock Stewardship of personal data on social networking sites: A design
   science approach.
 \newblock {\em International Journal of Information Management}, 56:102208.
+\newblock DOI: \url{https://doi.org/10.1016/j.ijinfomgt.2020.102208}
 
 \bibitem[Barcellos et~al. 2022]{barcellos2022towards}
 Barcellos, R., Bernardini, F., e Viterbo, J. (2022).
 \newblock Towards defining data interpretability in open data portals:
   Challenges and research opportunities.
 \newblock {\em Information Systems}, 106:101961.
+\newblock DOI: \url{https://doi.org/10.1016/j.is.2021.101961}
 
 \bibitem[Barreto et~al. 2018]{Barreto2018}
 Barreto, P., Salgado, L., e Viterbo, J. (2018).
@@ -18,12 +20,14 @@ Barreto, P., Salgado, L., e Viterbo, J. (2018).
   transparency enhancing tools.
 \newblock In {\em 2018 Federated Conference on Computer Science and Information
   Systems (FedCSIS)}, pages 897--906. IEEE.
+\newblock DOI: \url{https://doi.org/10.15439/2018F174}
 
 \bibitem[Bavaresco et~al. 2019]{bavaresco2019technological}
 Bavaresco, M.~V., D'Oca, S., Ghisi, E., e Lamberts, R. (2019).
 \newblock Technological innovations to assess and include the human dimension
   in the building-performance loop: A review.
 \newblock {\em Energy and Buildings}, 202:109365.
+\newblock DOI: \url{https://doi.org/10.1016/j.enbuild.2019.109365}
 
 \bibitem[Belizário 2023]{Belizario2023Interacao}
 Belizário, M.~G. (2023).
@@ -39,12 +43,14 @@ Brombacher, H., Houben, S., e Vos, S. (2022).
   system for healthy office environments.
 \newblock In {\em Proceedings of the 2022 ACM Designing Interactive Systems
   Conference}, page 1863 – 1877. Association for Computing Machinery, Inc.
+\newblock DOI: \url{https://doi.org/10.1145/3532106.3533473}
 
 \bibitem[Calvetti et~al. 2024]{calvetti2024human}
 Calvetti, D., Kifokeris, D., M{\^e}da, P., e Sousa, H. (2024).
 \newblock Human-data interaction as a critical enabler of eletronic performance
   monitoring at construction sites.
 \newblock {\em Journal of Information Technology in Construction}, 29.
+\newblock DOI: \url{https://doi.org/10.36680/j.itcon.2024.032}
 
 \bibitem[Calvetti et~al. 2021]{Calvetti2021173}
 Calvetti, D., Mêda, P., Sousa, H., e Gonçalves, M.~C. (2021).
@@ -53,6 +59,7 @@ Calvetti, D., Mêda, P., Sousa, H., e Gonçalves, M.~C. (2021).
 \newblock In D.M., H., A., C., J., O., D., N., e Y., X., editors, {\em EC3
   Conference 2021}, pages 173 -- 180. European Council on Computing in
   Construction (EC3).
+\newblock DOI: \url{https://doi.org/10.35490/ec3.2021.171}
 
 \bibitem[Capeleti 2024]{Capeleti2024Human}
 Capeleti, B.~S. (2024).
@@ -66,24 +73,28 @@ Cezar, B. G. d.~S. e Ma{\c{c}}ada, A. C.~G. (2023).
 \newblock Cognitive overload, anxiety, cognitive fatigue, and avoidance
   behavior and data literacy in big data environments.
 \newblock {\em Information Processing \& Management}, 60(6):103482.
+\newblock DOI: \url{https://doi.org/10.1016/j.ipm.2023.103482}
 
 \bibitem[Chalhoub et~al. 2024]{chalhoub2024useful}
 Chalhoub, G., Kraemer, M.~J., e Flechais, I. (2024).
 \newblock Useful shortcuts: Using design heuristics for consent and permission
   in smart home devices.
 \newblock {\em International Journal of Human-Computer Studies}, 182:103177.
+\newblock DOI: \url{https://doi.org/10.1016/j.ijhcs.2023.103177}
 
 \bibitem[Chatzimichali et~al. 2021]{Chatzimichali2021160}
 Chatzimichali, A., Harrison, R., e Chrysostomou, D. (2021).
 \newblock Toward privacy-sensitive human-robot interaction: Privacy terms and
   human-data interaction in the personal robot era.
 \newblock {\em Paladyn}, 12(1):160 – 174.
+\newblock DOI: \url{https://doi.org/10.1515/pjbr-2021-0013}
 
 \bibitem[Chowdhury e Dhawan 2016]{Chowdhury2016}
 Chowdhury, S.~N. e Dhawan, S. (2016).
 \newblock Hdi based data ownership model for smart cities.
 \newblock In {\em 2016 International Conference on Recent Trends in Information
   Technology (ICRTIT)}. Institute of Electrical and Electronics Engineers Inc.
+\newblock DOI: \url{https://doi.org/10.1109/ICRTIT.2016.7569514}
 
 \bibitem[Coleti et~al. 2024]{coleti2024grandihc}
 Coleti, T.~A., Divino, S. B.~S., Salgado, A. d.~L., Zacarias, R.~O., Saraiva,
@@ -93,6 +104,7 @@ Coleti, T.~A., Divino, S. B.~S., Salgado, A. d.~L., Zacarias, R.~O., Saraiva,
   usable privacy.
 \newblock In {\em Proceedings of the XXIII Brazilian Symposium on Human Factors
   in Computing Systems}, pages 1--24.
+\newblock DOI: \url{https://doi.org/10.1145/3702038.3702058}
 
 \bibitem[Coleti et~al. 2019]{Coleti2019DesigPatterns}
 Coleti, T.~A., Morandini, M., Vilela Leite~Filgueiras, L., Pizzigatti~Correa,
@@ -102,6 +114,7 @@ Coleti, T.~A., Morandini, M., Vilela Leite~Filgueiras, L., Pizzigatti~Correa,
 \newblock {\em Lecture Notes in Computer Science (including subseries Lecture
   Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)}, 11566
   LNCS:46 – 62.
+\newblock DOI: \url{https://doi.org/10.1007/978-3-030-22646-6_4}
 
 \bibitem[Crabtree 2016]{Crabtree2016}
 Crabtree, A. (2016).
@@ -109,6 +122,7 @@ Crabtree, A. (2016).
   digital economy.
 \newblock In {\em 2016 IEEE International Conference on Cloud Engineering
   Workshop (IC2EW)}, pages 124--129. IEEE.
+\newblock DOI: \url{https://doi.org/10.1109/IC2EW.2016.18}
 
 \bibitem[De~Almeida e De~Castro~Salgado 2019]{DeAlmeida2019}
 De~Almeida, M. C.~G. e De~Castro~Salgado, L.~C. (2019).
@@ -117,17 +131,20 @@ De~Almeida, M. C.~G. e De~Castro~Salgado, L.~C. (2019).
 \newblock In de~Santana~V.F., A., K., J.J., F., V., V., R.L., G., e C.A.S., S.,
   editors, {\em Proceedings of the 18th Brazilian Symposium on Human Factors in
   Computing Systems}. Association for Computing Machinery, Inc.
+\newblock DOI: \url{https://doi.org/10.1145/3357155.3358438}
 
 \bibitem[Dowthwaite et~al. 2024]{DOWTHWAITE2024}
 Dowthwaite, A., Cook, D., e Cox, A.~L. (2024).
 \newblock Privacy preferences in automotive data collection.
 \newblock {\em Transportation Research Interdisciplinary Perspectives}.
+\newblock DOI: \url{https://doi.org/10.1016/j.trip.2024.101022}
 
 \bibitem[Durango et~al. 2024]{durango2024data}
 Durango, I., Gallud, J.~A., e Penichet, V.~M. (2024).
 \newblock The data dance: choreographing seamless partnerships between humans,
   data, and genai.
 \newblock {\em International Journal of Data Science and Analytics}.
+\newblock DOI: \url{https://doi.org/10.1007/s41060-024-00684-w}
 
 \bibitem[Elhamdadi et~al. 2022]{Elhamdadi2022}
 Elhamdadi, H., Gaba, A., Kim, Y.-S., e Xiong, C. (2022).
@@ -135,23 +152,27 @@ Elhamdadi, H., Gaba, A., Kim, Y.-S., e Xiong, C. (2022).
 \newblock In {\em 2022 IEEE Evaluation and Beyond - Methodological Approaches
   for Visualization (BELIV)}, page 85 – 92. Institute of Electrical and
   Electronics Engineers Inc.
+\newblock DOI: \url{https://doi.org/10.1109/BELIV57783.2022.00014}
 
 \bibitem[Eremia et~al. 2017]{EREMIA2017}
 Eremia, M., Toma, L., e Sanduleac, M. (2017).
 \newblock The smart city concept in the 21st century.
 \newblock {\em Procedia Engineering}.
+\newblock DOI: \url{https://doi.org/10.1016/j.proeng.2017.02.357}
 
 \bibitem[Ferreira et~al. 2024]{ferreira2024connecting}
 Ferreira, M., Nunes, N., Ferreira, P., Pereira, H., e Nisi, V. (2024).
 \newblock Connecting audiences with climate change: Towards humanised and
   action-focused data interactions.
 \newblock {\em International Journal of Human-Computer Studies}, 192:103341.
+\newblock DOI: \url{https://doi.org/10.1016/j.ijhcs.2024.103341}
 
 \bibitem[Friedman e Cafaro 2024]{Friedman2024}
 Friedman, A. e Cafaro, F. (2024).
 \newblock Designing gestures for data exploration with public displays via
   identification studies.
 \newblock {\em Information (Switzerland)}, 15(6).
+\newblock DOI: \url{https://doi.org/10.3390/info15060292}
 
 \bibitem[{GDPR} 2016]{gdpr2016}
 {GDPR} (2016).
@@ -164,12 +185,14 @@ Haghighati, A. e Sedig, K. (2020).
 \newblock Vartta: A visual analytics system for making sense of real-time
   twitter data.
 \newblock {\em Data}, 5(1).
+\newblock DOI: \url{https://doi.org/10.3390/data5010020}
 
 \bibitem[Hayes et~al. 2024]{hayes2024making}
 Hayes, S., Jopling, M., Connor, S., Johnson, M., e Riordan, S. (2024).
 \newblock ‘making you aware of your own breathing’: human data interaction,
   disadvantage and skills in the community.
 \newblock {\em Postdigital Science and Education}.
+\newblock DOI: \url{https://doi.org/10.1007/s42438-023-00446-0}
 
 \bibitem[Hornung et~al. 2015]{Hornung2015}
 Hornung, H., Pereira, R., Baranauskas, M. C.~C., e Liu, K. (2015).
@@ -177,16 +200,19 @@ Hornung, H., Pereira, R., Baranauskas, M. C.~C., e Liu, K. (2015).
 \newblock {\em Lecture Notes in Computer Science (including subseries Lecture
   Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)},
   9169:37 -- 48.
+\newblock DOI: \url{https://doi.org/10.1007/978-3-319-20901-2_4}
 
 \bibitem[Hutton e Henderson 2017]{Hutton2017}
 Hutton, L. e Henderson, T. (2017).
 \newblock Beyond the eula: Improving consent for data mining.
 \newblock {\em Studies in Big Data}, 32:147 – 167.
+\newblock DOI: \url{https://doi.org/10.1007/978-3-319-54024-5_7}
 
 \bibitem[Jane{\v{c}}ek 2018]{janecek2018ownership}
 Jane{\v{c}}ek, V. (2018).
 \newblock Ownership of personal data in the internet of things.
 \newblock {\em Computer Law \& Security Review}, 34(5):1039--1052.
+\newblock DOI: \url{https://doi.org/10.1016/j.clsr.2018.04.007}
 
 \bibitem[Jones et~al. 2017]{Jones2017}
 Jones, R., Sailaja, N., e Kerlin, L. (2017).
@@ -194,6 +220,7 @@ Jones, R., Sailaja, N., e Kerlin, L. (2017).
   exploration of a reimagined privacy policy.
 \newblock In {\em British Computer Society Conference on Human-Computer
   Interaction}, volume 2017-July. BCS Learning and Development Ltd.
+\newblock DOI: \url{https://doi.org/10.14236/ewic/HCI2017.50}
 
 \bibitem[Kaufmann et~al. 2021]{kaufmann2021ethical}
 Kaufmann, K., Bork-H{\"u}ffer, T., Gudowsky, N., Rauhala, M., e Rutzinger, M.
@@ -203,22 +230,26 @@ Kaufmann, K., Bork-H{\"u}ffer, T., Gudowsky, N., Rauhala, M., e Rutzinger, M.
   mixed-methods project using mobile eye-tracking.
 \newblock {\em Journal of Information, Communication and Ethics in Society},
   19(3):391--408.
+\newblock DOI: \url{https://doi.org/10.1108/JICES-01-2021-0007}
 
 \bibitem[Kitchenham e Brereton 2013]{KITCHENHAM2013}
 Kitchenham, B. e Brereton, P. (2013).
 \newblock A systematic review of systematic review process research in software
   engineering.
 \newblock {\em Information and Software Technology}.
+\newblock DOI: \url{https://doi.org/10.1016/j.infsof.2013.07.010}
 
 \bibitem[Koesten et~al. 2021]{Koesten2021}
 Koesten, L., Gregory, K., Groth, P., e Simperl, E. (2021).
 \newblock Talking datasets – understanding data sensemaking behaviours.
 \newblock {\em International Journal of Human Computer Studies}, 146.
+\newblock DOI: \url{https://doi.org/10.1016/j.ijhcs.2020.102562}
 
 \bibitem[Koesten et~al. 2020]{Koesten2020}
 Koesten, L., Vougiouklis, P., Simperl, E., e Groth, P. (2020).
 \newblock Dataset reuse: Toward translating principles to practice.
 \newblock {\em Patterns}, 1(8).
+\newblock DOI: \url{https://doi.org/10.1016/j.patter.2020.100136}
 
 \bibitem[Konomi 2022]{Konomi2022}
 Konomi, S. (2022).
@@ -232,40 +263,47 @@ Lindley, J., Akmal, H.~A., Pilling, F., e Coulton, P. (2020).
 \newblock Researching ai legibility through design.
 \newblock In {\em Proceedings of the 2020 CHI Conference on Human Factors in
   Computing Systems}, pages 1--13. Association for Computing Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3313831.3376792}
 
 \bibitem[Lockwood 2020]{Lockwood2020AnAccessible}
 Lockwood, M. (2020).
 \newblock An accessible interface layer for self-sovereign identity.
 \newblock {\em Frontiers in Blockchain}, 3.
+\newblock DOI: \url{https://doi.org/10.3389/fbloc.2020.609101}
 
 \bibitem[Lockwood 2021]{Lockwood2021}
 Lockwood, M. (2021).
 \newblock Exploring value propositions to drive self-sovereign identity
   adoption.
 \newblock {\em Frontiers in Blockchain}, 4.
+\newblock DOI: \url{https://doi.org/10.3389/fbloc.2021.611945}
 
 \bibitem[Locoro et~al. 2020]{Locoro2020}
 Locoro, A., Cabitza, F., Ravarini, A., e Buono, P. (2020).
 \newblock Igv short scale to assess implicit value of visualizations through
   explicit interaction.
 \newblock {\em Applied Sciences (Switzerland)}, 10(18).
+\newblock DOI: \url{https://doi.org/10.3390/app10186189}
 
 \bibitem[Malgieri 2019]{malgieri2019automated}
 Malgieri, G. (2019).
 \newblock Automated decision-making in the eu member states: The right to
   explanation and other “suitable safeguards” in the national legislations.
 \newblock {\em Computer Law \& Security Review}, 35(5):105327.
+\newblock DOI: \url{https://doi.org/10.1016/j.clsr.2019.05.002}
 
 \bibitem[Malgieri e Niklas 2020]{malgieri2020vulnerable}
 Malgieri, G. e Niklas, J. (2020).
 \newblock Vulnerable data subjects.
 \newblock {\em Computer Law \& Security Review}, 37:105415.
+\newblock DOI: \url{https://doi.org/10.1016/j.clsr.2020.105415}
 
 \bibitem[Mashhadi et~al. 2014]{Mashhadi2014}
 Mashhadi, A., Kawsar, F., e Acer, U.~G. (2014).
 \newblock Human data interaction in iot: The ownership aspect.
 \newblock In {\em 2014 IEEE World Forum on Internet of Things (WF-IoT)}, pages
   159 -- 162. IEEE Computer Society.
+\newblock DOI: \url{https://doi.org/10.1109/WF-IoT.2014.6803139}
 
 \bibitem[Meireles e Hornung 2016]{Meireles2016}
 Meireles, P.~E. e Hornung, H. (2016).
@@ -273,16 +311,19 @@ Meireles, P.~E. e Hornung, H. (2016).
 \newblock In {\em Proceedings of the 15th Brazilian Symposium on Human Factors
   in Computing Systems}, volume Part F128046. Association for Computing
   Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3033701.3033753}
 
 \bibitem[Mortier et~al. 2015]{mortier2015humandatainteractionhumanface}
 Mortier, R., Haddadi, H., Henderson, T., McAuley, D., e Crowcroft, J. (2015).
 \newblock Human-data interaction: The human face of the data-driven society.
+\newblock DOI: \url{https://doi.org/10.48550/arXiv.1412.6159}
 
 \bibitem[Mu e Zhao 2024]{mu2024institutional}
 Mu, R. e Zhao, X. (2024).
 \newblock How do institutional dimensions of open government data affect
   innovation? evidence from research institutes in china.
 \newblock {\em Aslib Journal of Information Management}, 76(1):237--259.
+\newblock DOI: \url{https://doi.org/10.1108/AJIM-07-2023-0243}
 
 \bibitem[Page et~al. 2021]{prisma2021}
 Page, M.~J., McKenzie, J.~E., Bossuyt, P.~M., Boutron, I., Hoffmann, T.~C.,
@@ -291,12 +332,14 @@ Page, M.~J., McKenzie, J.~E., Bossuyt, P.~M., Boutron, I., Hoffmann, T.~C.,
 \newblock The prisma 2020 statement: an updated guideline for reporting
   systematic reviews.
 \newblock {\em bmj}, 372.
+\newblock DOI: \url{https://doi.org/10.1136/bmj.n71}
 
 \bibitem[Parviainen 2016]{Parviainen2016}
 Parviainen, J. (2016).
 \newblock Quantified bodies in the checking loop: Analyzing the choreographies
   of biomonitoring and generating big data.
 \newblock {\em Human Technology}, 12(1):56 -- 73.
+\newblock DOI: \url{https://doi.org/10.17011/ht/urn.201605192620}
 
 \bibitem[Pereira et~al. 2024]{Pereira}
 Pereira, R., Darin, T., e Silveira, M.~S. (2024).
@@ -304,18 +347,21 @@ Pereira, R., Darin, T., e Silveira, M.~S. (2024).
   in brazil for 2025-2035.
 \newblock In {\em Proceedings of the XXIII Brazilian Symposium on Human Factors
   in Computing Systems}. Association for Computing Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3702038.3702061}
 
 \bibitem[Refat et~al. 2023]{Refat2023}
 Refat, N., Patwary, M., e Rahman, M.~A. (2023).
 \newblock Digital inclusion towards e-governance: Challenges and issues.
 \newblock {\em Postdigital Science and Education (Netherlands)}, Part F3831:135
   – 150.
+\newblock DOI: \url{https://doi.org/10.1007/978-3-031-31875-7_8}
 
 \bibitem[Sailaja et~al. 2021a]{Sailaja2021Designing}
 Sailaja, N., Jones, R., e McAuley, D. (2021a).
 \newblock Designing for human data interaction in data-driven media
   experiences.
 \newblock Association for Computing Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3411763.3451808}
 
 \bibitem[Sailaja et~al. 2021b]{Sailaja2021}
 Sailaja, N., Lindley, J., Urquhart, L., McAuley, D., e Forrester, I. (2021b).
@@ -323,12 +369,14 @@ Sailaja, N., Lindley, J., Urquhart, L., McAuley, D., e Forrester, I. (2021b).
   theory to practice using design as a vehicle.
 \newblock In {\em Extended Abstracts of the 2021 CHI Conference on Human
   Factors in Computing Systems}. Association for Computing Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3411763.3441344}
 
 \bibitem[Seidelin et~al. 2020]{seidelin2020foregrounding}
 Seidelin, C., Dittrich, Y., e Gr{\"o}nvall, E. (2020).
 \newblock Foregrounding data in co-design – an exploration of how data may
   become an object of design.
 \newblock {\em International Journal of Human-Computer Studies}, 143:102505.
+\newblock DOI: \url{https://doi.org/10.1016/j.ijhcs.2020.102505}
 
 \bibitem[Streitz 2019]{streitz2019beyond}
 Streitz, N. (2019).
@@ -336,6 +384,7 @@ Streitz, N. (2019).
   ‘smart-everything’paradigm.
 \newblock {\em Journal of Ambient Intelligence and Humanized Computing},
   10(2):791--812.
+\newblock DOI: \url{https://doi.org/10.1007/s12652-018-0824-1}
 
 \bibitem[Strey 2019]{Strey2019Human}
 Strey, M.~R. (2019).
@@ -349,35 +398,41 @@ Tendedez, H., Ferrario, M.-A., McNaney, R., e Gradinar, A. (2022).
 \newblock Exploring human-data interaction in clinical decision-making using
   scenarios: co-design study.
 \newblock {\em JMIR human factors}, 9(2):e32456.
+\newblock DOI: \url{https://doi.org/10.2196/32456}
 
 \bibitem[Trajkova et~al. 2020]{Trajkova2020}
 Trajkova, M., Alhakamy, A., Cafaro, F., Mallappa, R., e Kankara, S.~R. (2020).
 \newblock Move your body: Engaging museum visitors with human-data interaction.
 \newblock In {\em Proceedings of the 2020 chi conference on human factors in
   computing systems}. Association for Computing Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3313831.3376186}
 
 \bibitem[Turkay et~al. 2021]{Turkay2021}
 Turkay, C., Von~Landesberger, T., Archambault, D., Liu, S., e Chang, R. (2021).
 \newblock Special issue on interactive visual analytics for making explainable
   and accountable decisions.
 \newblock {\em ACM Transactions on Interactive Intelligent Systems}, 11(3-4).
+\newblock DOI: \url{https://doi.org/10.1145/3471903}
 
 \bibitem[Victorelli e Reis 2020]{Victorelli2020Human}
 Victorelli, E.~Z. e Reis, J. C. d.~R. (2020).
 \newblock Human-data interaction design guidelines for visualization systems.
 \newblock In {\em Proceedings of the 19th Brazilian Symposium on Human Factors
   in Computing Systems}. Association for Computing Machinery.
+\newblock DOI: \url{https://doi.org/10.1145/3424953.3426511}
 
 \bibitem[Yuan et~al. 2024]{Yuan20243615}
 Yuan, J., Bhattacharjee, K., Islam, A.~Z., e Dasgupta, A. (2024).
 \newblock Trivea: Transparent ranking interpretation using visual explanation
   of black-box algorithmic rankers.
 \newblock {\em Visual Computer}, 40(5):3615 – 3631.
+\newblock DOI: \url{https://doi.org/10.1007/s00371-023-03055-x}
 
 \bibitem[Zou et~al. 2020]{Zou2020769}
 Zou, N., Liang, S., e He, D. (2020).
 \newblock Issues and challenges of user and data interaction in
   healthcare-related iot: A systematic review.
 \newblock {\em Library Hi Tech}, 38(4):769 – 782.
+\newblock DOI: \url{https://doi.org/10.1108/LHT-09-2019-0177}
 
 \end{thebibliography}

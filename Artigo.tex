@@ -39,6 +39,7 @@
 \usepackage{pdfcomment}
 \usepackage{float}
 \usepackage{xurl}
+\urlstyle{same} % URLs/DOIs das referências na mesma fonte do texto
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{tikz}
@@ -268,33 +269,28 @@ Para fundamentar a busca e a seleção dos estudos destinados a responder a essa
 \caption{Critérios de Inclusão (CI) e Exclusão (CE)}
 \label{tab:criterios}
 \scriptsize
-\renewcommand{\arraystretch}{0.85}
-\begin{tabular}{p{0.12\linewidth} p{0.8\linewidth}}
+\begin{tabular}{p{0.11\linewidth} p{0.06\linewidth} p{0.71\linewidth}}
 \hline
-\textbf{Código} & \textbf{Descrição do Critério} \\
+\textbf{Tipo} & \textbf{Código} & \textbf{Descrição do Critério} \\
 \hline
-\multicolumn{2}{c}{\textbf{Critérios de Inclusão (CI)}} \\
+Inclusão & \textbf{CI1} & Trabalhos que proponham, definam ou aprimorem princípios teóricos e fundamentais da IHD. \\
+Inclusão & \textbf{CI2} & Estudos que apresentem a formulação ou aplicação prática de \textit{frameworks} baseados nesses princípios. \\
+Inclusão & \textbf{CI3} & Pesquisas focadas no desenvolvimento, aplicação ou validação de métricas e métodos de avaliação em sistemas de IHD. \\
+Inclusão & \textbf{CI4} & Artigos que relatem resultados empíricos (qualitativos ou quantitativos) acerca da eficácia e da usabilidade de soluções ou \textit{frameworks} de IHD. \\
+Inclusão & \textbf{CI5} & Modelos teóricos sustentados e validados por evidências concretas, tais como estudos de caso e experimentos controlados. \\
+Inclusão & \textbf{CI6} & Revisões sistemáticas e mapeamentos da literatura que ofereçam contribuições originais ou consolidações teóricas relevantes para a área. \\
+Inclusão & \textbf{CI7} & Publicações submetidas a processo de revisão por pares (\textit{peer-review}), incluindo anais de conferências indexadas e periódicos acadêmicos. \\
+Inclusão & \textbf{CI8} & Trabalhos publicados no período estabelecido para o levantamento metodológico, compreendendo os anos de 2014 a 2024. \\
 \hline
-\textbf{CI1} & Trabalhos que proponham, definam ou aprimorem princípios teóricos e fundamentais da IHD. \\
-\textbf{CI2} & Estudos que apresentem a formulação ou aplicação prática de \textit{frameworks} baseados nesses princípios. \\
-\textbf{CI3} & Pesquisas focadas no desenvolvimento, aplicação ou validação de métricas e métodos de avaliação em sistemas de IHD. \\
-\textbf{CI4} & Artigos que relatem resultados empíricos (qualitativos ou quantitativos) acerca da eficácia e da usabilidade de soluções ou \textit{frameworks} de IHD. \\
-\textbf{CI5} & Modelos teóricos sustentados e validados por evidências concretas, tais como estudos de caso e experimentos controlados. \\
-\textbf{CI6} & Revisões sistemáticas e mapeamentos da literatura que ofereçam contribuições originais ou consolidações teóricas relevantes para a área. \\
-\textbf{CI7} & Publicações submetidas a processo de revisão por pares (\textit{peer-review}), incluindo anais de conferências indexadas e periódicos acadêmicos. \\
-\textbf{CI8} & Trabalhos publicados no período estabelecido para o levantamento metodológico, compreendendo os anos de 2014 a 2024. \\
-\hline
-\multicolumn{2}{c}{\textbf{Critérios de Exclusão (CE)}} \\
-\hline
-\textbf{CE1} & Trabalhos com metodologia não replicável ou que não apresentem uma descrição clara e rigorosa dos procedimentos adotados. \\
-\textbf{CE2} & Artigos que citem a IHD de maneira apenas tangencial ou superficial, sem aprofundamento em seus princípios, \textit{frameworks} ou métricas. \\
-\textbf{CE3} & Estudos focados exclusivamente em visualização de dados, mas que não abordem o componente ativo de interação humana. \\
-\textbf{CE4} & Pesquisas que empreguem a sigla ou o termo atrelado à IHD em contextos não correlatos (como interfaces estritas de \textit{hardware} ou interações em baixo nível computacional). \\
-\textbf{CE5} & Trabalhos publicados em período anterior a 2014, situando-se fora do recorte temporal delimitado para a revisão. \\
-\textbf{CE6} & Documentos disponibilizados apenas em formato de resumo expandido, \textit{abstract}, ou cujos textos completos encontravam-se indisponíveis. \\
-\textbf{CE7} & Documentos com texto integral indisponível gratuitamente (restritos a \textit{paywalls} ou bibliotecas pagas). \\
-\textbf{CE8} & Artigos voltados estritamente à área médica ou clínica, afastando-se do escopo sociotécnico e urbano estabelecido por esta investigação. \\
-\textbf{CE9} & Registros duplicados nas bases de dados, sendo contabilizada para análise apenas a versão mais completa, recente ou indexada na base prioritária. \\
+Exclusão & \textbf{CE1} & Trabalhos com metodologia não replicável ou que não apresentem uma descrição clara e rigorosa dos procedimentos adotados. \\
+Exclusão & \textbf{CE2} & Artigos que citem a IHD de maneira apenas tangencial ou superficial, sem aprofundamento em seus princípios, \textit{frameworks} ou métricas. \\
+Exclusão & \textbf{CE3} & Estudos focados exclusivamente em visualização de dados, mas que não abordem o componente ativo de interação humana. \\
+Exclusão & \textbf{CE4} & Pesquisas que empreguem a sigla ou o termo atrelado à IHD em contextos não correlatos (como interfaces estritas de \textit{hardware} ou interações em baixo nível computacional). \\
+Exclusão & \textbf{CE5} & Trabalhos publicados em período anterior a 2014, situando-se fora do recorte temporal delimitado para a revisão. \\
+Exclusão & \textbf{CE6} & Documentos disponibilizados apenas em formato de resumo expandido, \textit{abstract}, ou cujos textos completos encontravam-se indisponíveis. \\
+Exclusão & \textbf{CE7} & Documentos com texto integral indisponível gratuitamente (restritos a \textit{paywalls} ou bibliotecas pagas). \\
+Exclusão & \textbf{CE8} & Artigos voltados estritamente à área médica ou clínica, afastando-se do escopo sociotécnico e urbano estabelecido por esta investigação. \\
+Exclusão & \textbf{CE9} & Registros duplicados nas bases de dados, sendo contabilizada para análise apenas a versão mais completa, recente ou indexada na base prioritária. \\
 \hline
 \end{tabular}
 \end{table}
